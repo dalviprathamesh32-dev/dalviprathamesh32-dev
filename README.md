@@ -11,8 +11,8 @@ Third-year IT student at MCT's Rajiv Gandhi Institute of Technology, Mumbai. I b
 - **Tools:** Docker, Git, Linux (WSL)
 
 ## Projects
-- **[SIH26228 TrustLayer-CV](https://github.com/dalviprathamesh32-dev/SIH26228-TrustLayer-CV)**: cryptographic integrity and provenance layer for tactical computer vision pipelines. Built the full prototype and demo.
-- **[SIH26106 VAJRA](https://github.com/dalviprathamesh32-dev/SIH26106-Vajra)**: email threat and forensic intelligence platform. Built the backend (team project).
+- **[SIH26228 TrustLayer-CV](https://github.com/dalviprathamesh32-dev/SIH26228-TrustLayer-CV)**: cryptographic integrity and provenance layer for tactical computer vision pipelines. Built the full prototype and demo with AI assistance (team project).
+- **[SIH26106 VAJRA](https://github.com/dalviprathamesh32-dev/SIH26106-Vajra)**: email threat and forensic intelligence platform. Built the backend (AI assisted) & I understand every module (team project).
 - **[ZeroTrace](https://github.com/dalviprathamesh32-dev/ZeroTrace)**:  Self-destructing, client-side encrypted messages built with FastAPI and Redis. AES-256-GCM in the browser, view-once delivery, configurable expiry, per-IP rate limiting and CSP.
 
 ## Currently
